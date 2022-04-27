@@ -18,7 +18,7 @@ import type {
   fullWidth,
   ripple,
   className,
-  children
+  children,
 } from "../../types/components/button";
 import {
   propTypesVariant,
@@ -27,17 +27,17 @@ import {
   propTypesFullWidth,
   propTypesRipple,
   propTypesClassName,
-  propTypesChildren
+  propTypesChildren,
 } from "../../types/components/button";
 
 export interface ButtonProps extends React.ComponentProps<"button"> {
   variant?: variant;
   size?: size;
-  color?: color,
-  fullWidth?: fullWidth,
-  ripple?: ripple,
-  className?: className,
-  children: children,
+  color?: color;
+  fullWidth?: fullWidth;
+  ripple?: ripple;
+  className?: className;
+  children: children;
 }
 
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
@@ -62,7 +62,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     const buttonBase = objectsToString(base.initial);
     const buttonVariant = objectsToString(
       variants[findMatch(valid.variants, variant, "filled")][
-      findMatch(valid.colors, color, "light-blue")
+        findMatch(valid.colors, color, "light-blue")
       ],
     );
     const buttonSize = objectsToString(sizes[findMatch(valid.sizes, size, "md")]);

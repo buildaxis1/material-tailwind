@@ -12,43 +12,39 @@ import type {
   ripple,
   className,
 } from "../../../types/components/button";
-import {
-  propTypesVariant,
-  propTypesSize,
-  propTypesColor
-} from "../../../types/components/button";
+import { propTypesVariant, propTypesSize, propTypesColor } from "../../../types/components/button";
 
 export interface ButtonStyleTypes {
-  defaultProps: {
-    variant: variant;
-    size: size;
-    color: color;
-    fullWidth: fullWidth;
-    ripple: ripple;
-    className: className;
+  defaultProps?: {
+    variant?: variant;
+    size?: size;
+    color?: color;
+    fullWidth?: fullWidth;
+    ripple?: ripple;
+    className?: className;
   };
-  valid: {
-    variants: string[];
-    sizes: string[];
-    colors: string[];
+  valid?: {
+    variants?: string[];
+    sizes?: string[];
+    colors?: string[];
   };
-  styles: {
-    base: {
-      initial: object;
-      fullWidth: object;
+  styles?: {
+    base?: {
+      initial?: object;
+      fullWidth?: object;
     };
-    sizes: {
-      sm: object;
-      md: object;
-      lg: object;
+    sizes?: {
+      sm?: object;
+      md?: object;
+      lg?: object;
     };
-    variants: {
-      filled: typeof buttonFilled;
-      gradient: typeof buttonGradient;
-      outlined: typeof buttonOutlined;
-      text: typeof buttonText;
+    variants?: {
+      filled?: typeof buttonFilled;
+      gradient?: typeof buttonGradient;
+      outlined?: typeof buttonOutlined;
+      text?: typeof buttonText;
     };
-  }
+  };
 }
 
 export const button: ButtonStyleTypes = {
